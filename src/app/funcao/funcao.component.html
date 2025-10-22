@@ -1,0 +1,16 @@
+<div>
+    <h2>
+        Função de Primeiro Grau
+    </h2>
+    <label>a: <input type="number" [(ngModel)]="a"></label>
+    <label>b: <input type="number" [(ngModel)]="b"></label>
+
+    <p>Equação: f(x) = {{a}}x + {{b}}</p>
+
+    <canvas baseChart
+        [datasets]="chartData"
+        [labels]="chartLabels"
+        [options]="chartOptions"
+        [type]="chartType">
+    </canvas>
+</div>
